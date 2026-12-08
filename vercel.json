@@ -1,8 +1,8 @@
 {
   "version": 2,
   "framework": null,
-  "buildCommand": "echo skip",
-  "outputDirectory": "public",
+  "buildCommand": "mkdir -p dist && cp -r public/. dist/ && rm -f dist/index.php dist/.htaccess",
+  "outputDirectory": "dist",
   "functions": { "api/index.php": { "runtime": "vercel-php@0.7.3" } },
   "rewrites": [{ "source": "/(.*)", "destination": "/api/index.php" }],
   "env": {
